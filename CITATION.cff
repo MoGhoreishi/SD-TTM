@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SD-TTM: a stage-based system dynamics model of household flood adaptation"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/MoGhoreishi/SD-TTM"
+authors:
+  - family-names: Ghoreishi
+    given-names: Mohammad
+    orcid: "https://orcid.org/0000-0002-5051-2763"
+    affiliation: "Global Institute for Water Security, University of Saskatchewan"
+  - family-names: Lindenschmidt
+    given-names: Karl-Erich
+    orcid: "https://orcid.org/0000-0001-6348-2295"
+    affiliation: "Global Institute for Water Security, University of Saskatchewan"
+keywords:
+  - system dynamics
+  - agent-based modeling
+  - flood adaptation
+  - Transtheoretical Model
+  - identifiability
+  - ice-jam flooding
+preferred-citation:
+  type: article
+  title: "When is a system dynamics model enough? Calibrating a stage-based system dynamics model against an empirically grounded agent-based model of household flood adaptation"
+  authors:
+    - family-names: Ghoreishi
+      given-names: Mohammad
+    - family-names: Lindenschmidt
+      given-names: Karl-Erich
+  journal: "Environmental Modelling & Software"
+  status: submitted
+  year: 2026

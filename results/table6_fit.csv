@@ -1,0 +1,6 @@
+variable,RMSE,NSE,PBIAS_percent,U_M,U_S,U_C
+Action (households),61.2,0.916,-8.5,0.14,0.22,0.64
+Contemplation (households),1400.4,-60.004,-10.2,0.05,0.52,0.43
+Precontemplation (households),1425.9,-1729.836,9.4,0.06,0.94,0.01
+Newly adapted per period (households),82.0,0.528,8.3,0.02,0.06,0.92
+Expected damage (CAD),356790.1,0.936,8.1,0.59,0.04,0.37
